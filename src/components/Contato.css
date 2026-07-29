@@ -1,0 +1,138 @@
+/* ============================================
+   ESTILOS: Contato
+   ============================================ */
+
+.contato {
+  padding: 80px 20px;
+  background: #0a0a1a;
+}
+
+.contato-container {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+/* Coluna de informações */
+.contato-info h3 {
+  color: #ffffff;
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+}
+
+.contato-info > p {
+  color: #a0a0b0;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.contato-detalhes {
+  margin-bottom: 25px;
+}
+
+.contato-item {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: #a0a0b0;
+  font-size: 0.95rem;
+}
+
+.contato-label {
+  color: #6366f1;
+  font-weight: 600;
+}
+
+/* Botões sociais */
+.contato-social {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.social-btn {
+  padding: 10px 20px;
+  border: 1px solid #6366f1;
+  color: #6366f1;
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: all 0.3s;
+}
+
+.social-btn:hover {
+  background: #6366f1;
+  color: #ffffff;
+}
+
+/* Botão de download */
+.btn-download {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #6366f1;
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-download:hover {
+  background: #4f46e5;
+}
+
+/* Formulário */
+.contato-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contato-form input,
+.contato-form textarea {
+  width: 100%;
+  padding: 14px 18px;
+  background: #1a1a2e;
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+.contato-form input:focus,
+.contato-form textarea:focus {
+  border-color: #6366f1;
+}
+
+.contato-form textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.btn-enviar {
+  padding: 14px;
+  background: #6366f1;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-enviar:hover {
+  background: #4f46e5;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .contato-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}

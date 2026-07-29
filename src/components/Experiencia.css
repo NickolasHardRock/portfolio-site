@@ -1,0 +1,78 @@
+/* ============================================
+   ESTILOS: Experiência (Timeline)
+   ============================================ */
+
+.experiencia {
+  padding: 80px 20px;
+  background: #0f0f1e;
+}
+
+/* Container da timeline */
+.timeline {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 30px;
+}
+
+/* Linha vertical */
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 8px;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(99, 102, 241, 0.3);
+}
+
+/* Item individual */
+.timeline-item {
+  position: relative;
+  margin-bottom: 40px;
+}
+
+/* Bolinha na timeline */
+.timeline-marker {
+  position: absolute;
+  left: -26px;
+  top: 5px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #6366f1;
+  border: 2px solid #0f0f1e;
+}
+
+/* Conteúdo */
+.timeline-content {
+  background: #1a1a2e;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+}
+
+.timeline-periodo {
+  color: #6366f1;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.timeline-cargo {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin: 8px 0 5px;
+}
+
+.timeline-empresa {
+  color: #818cf8;
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 10px;
+}
+
+.timeline-descricao {
+  color: #a0a0b0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}

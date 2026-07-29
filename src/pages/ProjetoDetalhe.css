@@ -1,0 +1,143 @@
+/* ============================================
+   ESTILOS: ProjetoDetalhe (Página Individual)
+   ============================================ */
+
+.projeto-detalhe {
+  min-height: 100vh;
+  background: #0a0a1a;
+}
+
+.projeto-detalhe-conteudo {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 100px 20px 60px;
+}
+
+/* Botão voltar */
+.btn-voltar {
+  display: inline-block;
+  color: #6366f1;
+  text-decoration: none;
+  font-size: 1rem;
+  margin-bottom: 30px;
+  transition: color 0.3s;
+}
+
+.btn-voltar:hover {
+  color: #818cf8;
+}
+
+/* Imagem grande */
+.projeto-detalhe-imagem {
+  width: 100%;
+  height: 400px;
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 30px;
+  background: #1a1a2e;
+}
+
+.projeto-detalhe-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Título */
+.projeto-detalhe-titulo {
+  font-size: 2.2rem;
+  color: #ffffff;
+  margin-bottom: 15px;
+}
+
+/* Descrição curta */
+.projeto-detalhe-descricao {
+  color: #a0a0b0;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* Seções de detalhes */
+.projeto-detalhe-info,
+.projeto-detalhe-tech {
+  margin-bottom: 30px;
+}
+
+.projeto-detalhe-info h3,
+.projeto-detalhe-tech h3 {
+  color: #6366f1;
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.projeto-detalhe-info p {
+  color: #c0c0d0;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+/* Tags */
+.projeto-detalhe-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background: rgba(99, 102, 241, 0.15);
+  color: #818cf8;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 0.9rem;
+}
+
+/* Links */
+.projeto-detalhe-links {
+  display: flex;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.btn-demo,
+.btn-github {
+  padding: 12px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.btn-demo {
+  background: #6366f1;
+  color: #ffffff;
+}
+
+.btn-demo:hover {
+  background: #4f46e5;
+}
+
+.btn-github {
+  border: 2px solid #6366f1;
+  color: #6366f1;
+}
+
+.btn-github:hover {
+  background: #6366f1;
+  color: #ffffff;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .projeto-detalhe-imagem {
+    height: 250px;
+  }
+
+  .projeto-detalhe-titulo {
+    font-size: 1.6rem;
+  }
+
+  .projeto-detalhe-links {
+    flex-direction: column;
+  }
+}

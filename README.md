@@ -1,70 +1,103 @@
-# Getting Started with Create React App
+# Portfólio Profissional - React
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Site portfólio completo desenvolvido em React com tema escuro moderno.
 
-## Available Scripts
+## Estrutura do Projeto
 
-In the project directory, you can run:
+```
+portfolio-site/
+├── public/
+│   └── index.html              # HTML base
+├── src/
+│   ├── data/
+│   │   └── portfolioData.js    # TODOS os dados do portfólio (edite aqui!)
+│   ├── components/
+│   │   ├── Navbar.js           # Barra de navegação
+│   │   ├── Hero.js             # Apresentação principal
+│   │   ├── Tecnologias.js      # Barras de progresso de skills
+│   │   ├── Projetos.js         # Cards dos projetos
+│   │   ├── Experiencia.js      # Timeline de experiência
+│   │   ├── Formacao.js         # Formação acadêmica
+│   │   ├── Certificacoes.js    # Lista de certificações
+│   │   ├── Contato.js          # Formulário + download de currículo
+│   │   └── Footer.js           # Rodapé
+│   ├── pages/
+│   │   ├── Home.js             # Página principal (reúne todos os componentes)
+│   │   └── ProjetoDetalhe.js   # Página individual de cada projeto
+│   ├── App.js                  # Componente raiz com rotas
+│   ├── App.css                 # Estilos globais
+│   └── index.js                # Ponto de entrada
+└── package.json
+```
 
-### `npm start`
+## Como Usar
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+### 1. Criar o projeto com Create React App
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+```bash
+npx create-react-app portfolio-site
+cd portfolio-site
+```
 
-### `npm test`
+### 2. Instalar dependência adicional (react-router-dom)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+```bash
+npm install react-router-dom
+```
 
-### `npm run build`
+### 3. Substituir os arquivos
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Copie os arquivos deste repositório para a pasta `src/` do seu projeto criado.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### 4. Personalizar os dados
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Edite o arquivo `src/data/portfolioData.js` e substitua os dados de exemplo pelos seus dados reais.
 
-### `npm run eject`
+### 5. Adicionar imagens de projetos
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+Coloque as imagens dos seus projetos na pasta `public/projetos/` e atualize os caminhos em `portfolioData.js`.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 6. Adicionar seu currículo
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+Coloque seu currículo em PDF na pasta `public/` com o nome `curriculo.pdf`.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+### 7. Rodar o projeto
 
-## Learn More
+```bash
+npm start
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+O site abrirá em http://localhost:3000
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## Seções Incluídas
 
-### Code Splitting
+| Seção | Descrição |
+|-------|-----------|
+| Quem Sou | Apresentação pessoal com foto, nome, título e descrição |
+| Tecnologias | Barras de progresso com nível de domínio |
+| Projetos | Cards com link para página individual de cada projeto |
+| Experiência | Timeline com histórico profissional |
+| Formação | Cards com cursos e formação acadêmica |
+| Certificações | Lista clicável com links para verificação |
+| Currículo | Botão para download do PDF |
+| Contato | Formulário + links para GitHub e LinkedIn |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+## Rotas
 
-### Analyzing the Bundle Size
+| Rota | Página |
+|------|--------|
+| `/` | Página principal com todas as seções |
+| `/projeto/projeto-1` | Página individual do projeto 1 |
+| `/projeto/projeto-2` | Página individual do projeto 2 |
+| `/projeto/projeto-3` | Página individual do projeto 3 |
+| `/projeto/projeto-4` | Página individual do projeto 4 |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+## Personalização
 
-### Making a Progressive Web App
+Para adicionar um novo projeto, basta adicionar um novo objeto no array `projetos` em `portfolioData.js`. A página individual será criada automaticamente com base no `id` do projeto.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## Tecnologias Usadas
 
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- React 18
+- React Router DOM (para navegação entre páginas)
+- CSS puro (sem frameworks de estilo)

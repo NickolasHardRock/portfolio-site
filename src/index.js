@@ -1,17 +1,24 @@
-import React from 'react';
-import ReactDOM from 'react-dom/client';
-import './index.css';
-import App from './App';
-import reportWebVitals from './reportWebVitals';
+/*
+ * ============================================
+ * PONTO DE ENTRADA DA APLICAÇÃO
+ * ============================================
+ * Este arquivo é o primeiro a ser executado.
+ * Ele renderiza o componente App dentro do
+ * elemento root do HTML.
+ * ============================================
+ */
 
-const root = ReactDOM.createRoot(document.getElementById('root'));
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
+import "./App.css"
+
+// Encontra o elemento com id="root" no HTML
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+// Renderiza o App dentro desse elemento
 root.render(
   <React.StrictMode>
     <App />
   </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();

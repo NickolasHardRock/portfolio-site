@@ -1,0 +1,60 @@
+/* ============================================
+   ESTILOS: Formação Acadêmica
+   ============================================ */
+
+.formacao {
+  padding: 80px 20px;
+  background: #0a0a1a;
+}
+
+.formacao-grid {
+  max-width: 900px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 30px;
+}
+
+.formacao-card {
+  background: #1a1a2e;
+  padding: 30px;
+  border-radius: 12px;
+  border: 1px solid rgba(99, 102, 241, 0.2);
+  transition: transform 0.3s;
+}
+
+.formacao-card:hover {
+  transform: translateY(-3px);
+}
+
+.formacao-icone {
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.formacao-curso {
+  color: #ffffff;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+}
+
+.formacao-instituicao {
+  color: #818cf8;
+  font-size: 1rem;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+
+.formacao-periodo {
+  color: #6366f1;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.formacao-descricao {
+  color: #a0a0b0;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
